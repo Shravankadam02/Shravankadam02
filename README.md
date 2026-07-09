@@ -44,7 +44,7 @@ Strong foundation in **REST API design**, **JWT/OAuth authentication**, and **ro
 **Open To:**
 - Full-Stack / Backend-focused internships and roles
 - AgriTech & FinTech product engineering
-- GCC opportunities in Pune
+- GCC opportunities
 - Collaboration on scalable, real-world MERN systems
 
 <br/>
@@ -187,20 +187,6 @@ Implemented full authentication lifecycle — JWT access/refresh tokens, bcrypt 
 
 ---
 
-## <img src="https://img.shields.io/badge/-Coding%20Profiles-A78BFA?style=flat-square"/>
-
-<div align="center">
-
-<a href="https://leetcode.com/u/ShravanKadam_02/">
-  <img src="https://img.shields.io/badge/LeetCode-ShravanKadam__02-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=1a1a2e"/>
-</a>
-
-</div>
-
-<br/>
-
----
-
 ## <img src="https://img.shields.io/badge/-GitHub%20Analytics-7C3AED?style=flat-square"/>
 
 <div align="center">
@@ -256,9 +242,9 @@ Implemented full authentication lifecycle — JWT access/refresh tokens, bcrypt 
 
 ```yaml
 learning:
-  - System Design Fundamentals
-  - PostgreSQL at scale
-  - Advanced authentication patterns (OAuth, refresh token rotation)
+  - System Design
+  - Gen AI
+  - DEVOPS
 
 building:
   - KrishiGo (payments, payouts, dispute resolution)
@@ -271,7 +257,7 @@ exploring:
 open_to:
   - Full-Stack / Backend Internships
   - AgriTech & FinTech Product Engineering
-  - GCC Opportunities (Pune)
+  - GCC Opportunities
 ```
 
 <br/>
